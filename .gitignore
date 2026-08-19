@@ -1,0 +1,18 @@
+# Environment variables/API keys
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Optional environment folders
+.venv/
+venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
