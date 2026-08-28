@@ -1,0 +1,7 @@
+job,elo_band,n_seats_26.16,pieces,other_pp,direction,verdict
+Less default roam,low,3581,roam -0.5pp (toward); lane +2.2pp (toward),-1.7,toward,"toward, do not credit"
+Less default roam,high,3701,roam -1.1pp (toward); lane -1.3pp (against),2.4,mixed,mixed
+Bot mages less dominant vs ADCs,low,3581,mage -0.9pp (toward); adc +0.5pp (toward),0.3,toward,intended
+Bot mages less dominant vs ADCs,high,3702,mage -4.8pp (toward); adc +5.7pp (toward),-0.9,toward,intended
+Jungle off Sundered Sky,low,3582,ad_fighter -1.7pp (toward); ap_tank +2.6pp (toward),-0.9,toward,intended
+Jungle off Sundered Sky,high,3702,ad_fighter -2.2pp (toward); ap_tank +2.0pp (toward),0.3,toward,intended

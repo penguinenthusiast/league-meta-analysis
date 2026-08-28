@@ -1,0 +1,755 @@
+champion,role,treatment_arm,exposed_class,stated_job,expected_direction,score_this_role,split_by_role,source
+Aatrox,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Aatrox,JUNGLE,system-exposed,ad_fighter_junglers,jungle_off_sundered,nerf,yes,no,pre-specified AD fighter jungle identity (Sundered Sky class)
+Aatrox,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Aatrox,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Aatrox,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Ahri,BOTTOM,system-exposed,bot_mages,adc_vs_bot_mages,suppress,yes,no,pre-specified mage-carry identity; notes named the class not the champs
+Ahri,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Ahri,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Ahri,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Ahri,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Akali,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Akali,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Akali,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Akali,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Akshan,BOTTOM,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes official ADC MR list
+Akshan,MIDDLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes also hoped for more AD mid
+Akshan,TOP,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Akshan,UTILITY,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Alistar,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Alistar,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Alistar,UTILITY,system-exposed,roaming_supports,less_default_roam,nerf,yes,no,pre-specified engage/roam support identity; quest hits leaving bot
+Ambessa,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Ambessa,JUNGLE,system-exposed,ad_fighter_junglers,jungle_off_sundered,nerf,yes,no,pre-specified AD fighter jungle identity (Sundered Sky class)
+Ambessa,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Ambessa,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Ambessa,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Amumu,JUNGLE,system-exposed,ap_and_tank_junglers,jungle_off_sundered,buff,yes,no,pre-specified AP/tank jungle identity (pet scaling)
+Amumu,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Amumu,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Anivia,BOTTOM,system-exposed,bot_mages,adc_vs_bot_mages,suppress,yes,no,pre-specified mage-carry identity; notes named the class not the champs
+Anivia,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Anivia,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Anivia,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Annie,BOTTOM,system-exposed,bot_mages,adc_vs_bot_mages,suppress,yes,no,pre-specified mage-carry identity; notes named the class not the champs
+Annie,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Annie,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Annie,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Annie,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Aphelios,BOTTOM,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes official ADC MR list
+Aphelios,JUNGLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Aphelios,MIDDLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes also hoped for more AD mid
+Aphelios,TOP,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Aphelios,UTILITY,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Ashe,,control,,,,no,no,empty role — keep for pick/win/ban; exclude from role-shape tables
+Ashe,BOTTOM,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes official ADC MR list
+Ashe,JUNGLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Ashe,MIDDLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes also hoped for more AD mid
+Ashe,TOP,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Ashe,UTILITY,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+AurelionSol,BOTTOM,system-exposed,bot_mages,adc_vs_bot_mages,suppress,yes,no,pre-specified mage-carry identity; notes named the class not the champs
+AurelionSol,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+AurelionSol,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+AurelionSol,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+AurelionSol,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Aurora,BOTTOM,system-exposed,bot_mages,adc_vs_bot_mages,suppress,yes,no,pre-specified mage-carry identity; notes named the class not the champs
+Aurora,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Aurora,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Aurora,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Azir,BOTTOM,direct,,named_26.16,buff,no,no,26.16 notes: Moderate laning help while PTA is his keystone
+Azir,MIDDLE,direct,,named_26.16,buff,yes,no,26.16 notes: Moderate laning help while PTA is his keystone
+Azir,TOP,direct,,named_26.16,buff,no,no,26.16 notes: Moderate laning help while PTA is his keystone
+Bard,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Bard,UTILITY,system-exposed,roaming_supports,less_default_roam,nerf,yes,no,pre-specified engage/roam support identity; quest hits leaving bot
+Belveth,BOTTOM,direct,,named_26.16,nerf,no,no,26.16 notes: Dull a Kayle-like late-game spike after the 26.15 update
+Belveth,JUNGLE,direct,,named_26.16,nerf,yes,no,26.16 notes: Dull a Kayle-like late-game spike after the 26.15 update
+Belveth,MIDDLE,direct,,named_26.16,nerf,no,no,26.16 notes: Dull a Kayle-like late-game spike after the 26.15 update
+Belveth,TOP,direct,,named_26.16,nerf,no,no,26.16 notes: Dull a Kayle-like late-game spike after the 26.15 update
+Belveth,UTILITY,direct,,named_26.16,nerf,no,no,26.16 notes: Dull a Kayle-like late-game spike after the 26.15 update
+Blitzcrank,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Blitzcrank,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Blitzcrank,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Blitzcrank,UTILITY,system-exposed,roaming_supports,less_default_roam,nerf,yes,no,pre-specified engage/roam support identity; quest hits leaving bot
+Brand,BOTTOM,system-exposed,bot_mages,adc_vs_bot_mages,suppress,yes,no,pre-specified mage-carry identity; notes named the class not the champs
+Brand,JUNGLE,system-exposed,ap_and_tank_junglers,jungle_off_sundered,buff,yes,no,pre-specified AP/tank jungle identity (pet scaling)
+Brand,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Brand,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Brand,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Braum,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Braum,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Braum,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Braum,UTILITY,system-exposed,lane_supports,less_default_roam,buff,yes,no,pre-specified sit-lane / peel identity; the other side of the roam job
+Briar,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Briar,JUNGLE,system-exposed,ad_fighter_junglers,jungle_off_sundered,nerf,yes,no,pre-specified AD fighter jungle identity (Sundered Sky class)
+Briar,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Briar,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Briar,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Caitlyn,BOTTOM,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes official ADC MR list
+Caitlyn,JUNGLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Caitlyn,MIDDLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes also hoped for more AD mid
+Caitlyn,TOP,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Caitlyn,UTILITY,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Camille,BOTTOM,direct,,named_26.16,mixed,no,yes,26.16 notes: Nerf support roam; keep or buff top
+Camille,JUNGLE,direct,,named_26.16,mixed,no,yes,26.16 notes: Nerf support roam; keep or buff top
+Camille,MIDDLE,direct,,named_26.16,mixed,no,yes,26.16 notes: Nerf support roam; keep or buff top
+Camille,TOP,direct,,named_26.16,buff,yes,yes,26.16 notes: Nerf support roam; keep or buff top
+Camille,UTILITY,direct,,named_26.16,nerf,yes,yes,26.16 notes: Nerf support roam; keep or buff top
+Cassiopeia,BOTTOM,system-exposed,bot_mages,adc_vs_bot_mages,suppress,yes,no,pre-specified mage-carry identity; notes named the class not the champs
+Cassiopeia,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Cassiopeia,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Cassiopeia,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Chogath,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Chogath,JUNGLE,system-exposed,ap_and_tank_junglers,jungle_off_sundered,buff,yes,no,pre-specified AP/tank jungle identity (pet scaling)
+Chogath,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Chogath,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Chogath,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Corki,BOTTOM,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes official ADC MR list
+Corki,JUNGLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Corki,MIDDLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes also hoped for more AD mid
+Corki,TOP,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Darius,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Darius,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Darius,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Darius,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Darius,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Diana,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Diana,JUNGLE,system-exposed,ap_and_tank_junglers,jungle_off_sundered,buff,yes,no,pre-specified AP jungle identity (pet AP scaling)
+Diana,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Diana,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Diana,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+DrMundo,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+DrMundo,JUNGLE,system-exposed,ap_and_tank_junglers,jungle_off_sundered,buff,yes,no,pre-specified tank jungle identity (pet HP/resist scaling)
+DrMundo,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+DrMundo,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+DrMundo,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Draven,BOTTOM,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes official ADC MR list
+Draven,JUNGLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Draven,MIDDLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes also hoped for more AD mid
+Draven,TOP,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Draven,UTILITY,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Ekko,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Ekko,JUNGLE,system-exposed,ap_and_tank_junglers,jungle_off_sundered,buff,yes,no,pre-specified AP jungle identity (pet AP scaling)
+Ekko,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Ekko,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Ekko,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Elise,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Elise,JUNGLE,system-exposed,ap_and_tank_junglers,jungle_off_sundered,buff,yes,no,pre-specified AP jungle identity (pet AP scaling)
+Elise,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Elise,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Elise,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Evelynn,JUNGLE,system-exposed,ap_and_tank_junglers,jungle_off_sundered,buff,yes,no,pre-specified AP jungle identity (pet AP scaling)
+Evelynn,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Ezreal,BOTTOM,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes official ADC MR list
+Ezreal,JUNGLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Ezreal,MIDDLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes also hoped for more AD mid
+Ezreal,TOP,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Ezreal,UTILITY,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+FiddleSticks,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+FiddleSticks,JUNGLE,system-exposed,ap_and_tank_junglers,jungle_off_sundered,buff,yes,no,pre-specified AP jungle identity (pet AP scaling)
+FiddleSticks,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+FiddleSticks,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+FiddleSticks,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Fiora,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Fiora,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Fiora,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Fiora,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Fizz,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Fizz,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Fizz,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Fizz,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Fizz,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Galio,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Galio,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Galio,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Galio,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Gangplank,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Gangplank,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Gangplank,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Gangplank,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Gangplank,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Garen,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Garen,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Garen,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Garen,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Garen,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Gnar,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Gnar,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Gnar,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Gnar,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Gragas,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Gragas,JUNGLE,system-exposed,ap_and_tank_junglers,jungle_off_sundered,buff,yes,no,pre-specified AP/tank jungle identity (pet scaling)
+Gragas,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Gragas,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Gragas,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Graves,BOTTOM,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes official ADC MR list
+Graves,JUNGLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Graves,MIDDLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes also hoped for more AD mid
+Graves,TOP,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Graves,UTILITY,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Gwen,BOTTOM,direct,,named_26.16,buff,no,no,26.16 notes: Restore passive sustain after earlier nerfs
+Gwen,JUNGLE,direct,,named_26.16,buff,no,no,26.16 notes: Restore passive sustain after earlier nerfs
+Gwen,MIDDLE,direct,,named_26.16,buff,no,no,26.16 notes: Restore passive sustain after earlier nerfs
+Gwen,TOP,direct,,named_26.16,buff,yes,no,26.16 notes: Restore passive sustain after earlier nerfs
+Hecarim,JUNGLE,system-exposed,ad_fighter_junglers,jungle_off_sundered,nerf,yes,no,pre-specified AD fighter jungle identity (Sundered Sky class)
+Heimerdinger,BOTTOM,system-exposed,bot_mages,adc_vs_bot_mages,suppress,yes,no,pre-specified mage-carry identity; notes named the class not the champs
+Heimerdinger,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Heimerdinger,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Heimerdinger,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Heimerdinger,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Hwei,BOTTOM,system-exposed,bot_mages,adc_vs_bot_mages,suppress,yes,no,pre-specified mage-carry identity; notes named the class not the champs
+Hwei,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Hwei,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Hwei,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Hwei,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Illaoi,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Illaoi,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Illaoi,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Irelia,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Irelia,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Irelia,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Irelia,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Irelia,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Ivern,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Ivern,JUNGLE,system-exposed,ap_and_tank_junglers,jungle_off_sundered,buff,yes,no,pre-specified AP jungle identity (pet AP scaling)
+Ivern,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Ivern,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Ivern,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Janna,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Janna,UTILITY,system-exposed,lane_supports,less_default_roam,buff,yes,no,pre-specified sit-lane / enchanter identity
+JarvanIV,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+JarvanIV,JUNGLE,system-exposed,ad_fighter_junglers,jungle_off_sundered,nerf,yes,no,pre-specified AD fighter jungle identity (Sundered Sky class)
+JarvanIV,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+JarvanIV,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+JarvanIV,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Jax,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Jax,JUNGLE,system-exposed,ad_fighter_junglers,jungle_off_sundered,nerf,yes,no,pre-specified AD fighter jungle identity (Sundered Sky class)
+Jax,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Jax,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Jax,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Jayce,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Jayce,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Jayce,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Jayce,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Jayce,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Jhin,BOTTOM,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes official ADC MR list
+Jhin,JUNGLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Jhin,MIDDLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes also hoped for more AD mid
+Jhin,TOP,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Jhin,UTILITY,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Jinx,BOTTOM,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes official ADC MR list
+Jinx,JUNGLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Jinx,TOP,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+KSante,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+KSante,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+KSante,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+KSante,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Kaisa,BOTTOM,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes official ADC MR list (Kai'Sa)
+Kaisa,JUNGLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Kaisa,MIDDLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes also hoped for more AD mid
+Kaisa,TOP,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Kaisa,UTILITY,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Kalista,BOTTOM,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes official ADC MR list
+Kalista,JUNGLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Kalista,MIDDLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes also hoped for more AD mid
+Kalista,TOP,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Karma,BOTTOM,system-exposed,bot_mages,adc_vs_bot_mages,suppress,yes,no,pre-specified mage-carry identity; notes named the class not the champs
+Karma,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Karma,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Karma,UTILITY,system-exposed,lane_supports,less_default_roam,buff,yes,no,pre-specified sit-lane / enchanter identity
+Karthus,BOTTOM,system-exposed,bot_mages,adc_vs_bot_mages,suppress,yes,no,pre-specified mage-carry identity; notes named the class not the champs
+Karthus,JUNGLE,system-exposed,ap_and_tank_junglers,jungle_off_sundered,buff,yes,no,pre-specified AP jungle identity (pet AP scaling)
+Karthus,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Karthus,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Karthus,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Kassadin,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Kassadin,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Katarina,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Katarina,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Katarina,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Katarina,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Kayle,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Kayle,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Kayle,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Kayle,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Kayn,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Kayn,JUNGLE,system-exposed,ad_fighter_junglers,jungle_off_sundered,nerf,yes,no,pre-specified AD fighter jungle identity (Sundered Sky class)
+Kayn,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Kayn,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Kayn,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Kennen,BOTTOM,direct,,named_26.16,buff,no,no,26.16 notes: Compensate Rocketbelt reshape for flank ults
+Kennen,MIDDLE,direct,,named_26.16,buff,yes,no,26.16 notes: Compensate Rocketbelt reshape for flank ults
+Kennen,TOP,direct,,named_26.16,buff,no,no,26.16 notes: Compensate Rocketbelt reshape for flank ults
+Kennen,UTILITY,direct,,named_26.16,buff,no,no,26.16 notes: Compensate Rocketbelt reshape for flank ults
+Khazix,JUNGLE,system-exposed,ad_fighter_junglers,jungle_off_sundered,nerf,yes,no,pre-specified AD fighter jungle identity (Sundered Sky class)
+Khazix,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Khazix,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Khazix,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Kindred,BOTTOM,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes official ADC MR list
+Kindred,JUNGLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the jungle-diversity job
+Kindred,MIDDLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes also hoped for more AD mid
+Kindred,TOP,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Kled,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Kled,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Kled,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Kled,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Kled,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+KogMaw,BOTTOM,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes official ADC MR list (Kog'Maw)
+KogMaw,JUNGLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+KogMaw,MIDDLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes also hoped for more AD mid
+KogMaw,TOP,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+KogMaw,UTILITY,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Leblanc,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Leblanc,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Leblanc,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Leblanc,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+LeeSin,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+LeeSin,JUNGLE,system-exposed,ad_fighter_junglers,jungle_off_sundered,nerf,yes,no,pre-specified AD fighter jungle identity (Sundered Sky class)
+LeeSin,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+LeeSin,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+LeeSin,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Leona,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Leona,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Leona,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Leona,UTILITY,system-exposed,roaming_supports,less_default_roam,nerf,yes,no,pre-specified engage/roam support identity; quest hits leaving bot
+Lillia,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Lillia,JUNGLE,system-exposed,ap_and_tank_junglers,jungle_off_sundered,buff,yes,no,pre-specified AP jungle identity (pet AP scaling)
+Lillia,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Lillia,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Lissandra,BOTTOM,system-exposed,bot_mages,adc_vs_bot_mages,suppress,yes,no,pre-specified mage-carry identity; notes named the class not the champs
+Lissandra,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Lissandra,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Lissandra,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Locke,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Locke,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Locke,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Locke,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Locke,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Lucian,BOTTOM,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes official ADC MR list
+Lucian,MIDDLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes also hoped for more AD mid
+Lucian,TOP,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Lucian,UTILITY,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Lulu,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Lulu,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Lulu,UTILITY,system-exposed,lane_supports,less_default_roam,buff,yes,no,pre-specified sit-lane / enchanter identity
+Lux,BOTTOM,system-exposed,bot_mages,adc_vs_bot_mages,suppress,yes,no,pre-specified mage-carry identity; notes named the class not the champs
+Lux,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Lux,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Lux,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Lux,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Malphite,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Malphite,JUNGLE,system-exposed,ap_and_tank_junglers,jungle_off_sundered,buff,yes,no,pre-specified tank jungle identity (pet resist/HP scaling)
+Malphite,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Malphite,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Malphite,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Malzahar,BOTTOM,system-exposed,bot_mages,adc_vs_bot_mages,suppress,yes,no,pre-specified mage-carry identity; notes named the class not the champs
+Malzahar,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Malzahar,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Malzahar,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Maokai,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Maokai,JUNGLE,system-exposed,ap_and_tank_junglers,jungle_off_sundered,buff,yes,no,pre-specified tank jungle identity (pet resist/HP scaling)
+Maokai,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Maokai,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Maokai,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+MasterYi,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+MasterYi,JUNGLE,system-exposed,ad_fighter_junglers,jungle_off_sundered,nerf,yes,no,pre-specified AD fighter jungle identity (Sundered Sky class)
+MasterYi,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+MasterYi,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+MasterYi,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Mel,BOTTOM,system-exposed,bot_mages,adc_vs_bot_mages,suppress,yes,no,pre-specified mage-carry identity; notes named the class not the champs
+Mel,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Mel,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Mel,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Milio,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Milio,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Milio,UTILITY,system-exposed,lane_supports,less_default_roam,buff,yes,no,pre-specified sit-lane / enchanter identity
+MissFortune,BOTTOM,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes official ADC MR list
+MissFortune,JUNGLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+MissFortune,MIDDLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes also hoped for more AD mid
+MissFortune,UTILITY,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+MonkeyKing,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+MonkeyKing,JUNGLE,system-exposed,ad_fighter_junglers,jungle_off_sundered,nerf,yes,no,pre-specified AD fighter jungle identity (Sundered Sky class)
+MonkeyKing,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+MonkeyKing,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+MonkeyKing,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Mordekaiser,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Mordekaiser,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Mordekaiser,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Mordekaiser,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Mordekaiser,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Morgana,BOTTOM,system-exposed,bot_mages,adc_vs_bot_mages,suppress,yes,no,pre-specified mage-carry identity; notes named the class not the champs
+Morgana,JUNGLE,system-exposed,ap_and_tank_junglers,jungle_off_sundered,buff,yes,no,pre-specified AP jungle identity (pet AP scaling)
+Morgana,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Morgana,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Morgana,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Naafiri,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Naafiri,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Naafiri,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Naafiri,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Naafiri,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Nami,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Nami,UTILITY,system-exposed,lane_supports,less_default_roam,buff,yes,no,pre-specified sit-lane / enchanter identity
+Nasus,BOTTOM,direct,,named_26.16,mixed,no,yes,26.16 notes: Pull jungle and top closer in Q stack power
+Nasus,JUNGLE,direct,,named_26.16,mixed,yes,yes,26.16 notes: Pull jungle and top closer in Q stack power
+Nasus,MIDDLE,direct,,named_26.16,mixed,no,yes,26.16 notes: Pull jungle and top closer in Q stack power
+Nasus,TOP,direct,,named_26.16,mixed,yes,yes,26.16 notes: Pull jungle and top closer in Q stack power
+Nasus,UTILITY,direct,,named_26.16,mixed,no,yes,26.16 notes: Pull jungle and top closer in Q stack power
+Nautilus,,control,,,,no,no,empty role — keep for pick/win/ban; exclude from role-shape tables
+Nautilus,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Nautilus,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Nautilus,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Nautilus,UTILITY,system-exposed,roaming_supports,less_default_roam,nerf,yes,no,pre-specified engage/roam support identity; quest hits leaving bot
+Neeko,,control,,,,no,no,empty role — keep for pick/win/ban; exclude from role-shape tables
+Neeko,BOTTOM,system-exposed,bot_mages,adc_vs_bot_mages,suppress,yes,no,pre-specified mage-carry identity; notes named the class not the champs
+Neeko,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Neeko,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Neeko,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Neeko,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Nidalee,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Nidalee,JUNGLE,system-exposed,ap_and_tank_junglers,jungle_off_sundered,buff,yes,no,pre-specified AP jungle identity (pet AP scaling)
+Nidalee,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Nidalee,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Nidalee,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Nilah,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Nilah,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Nilah,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Nocturne,JUNGLE,system-exposed,ad_fighter_junglers,jungle_off_sundered,nerf,yes,no,pre-specified AD fighter jungle identity (Sundered Sky class)
+Nocturne,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Nocturne,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Nunu,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Nunu,JUNGLE,system-exposed,ap_and_tank_junglers,jungle_off_sundered,buff,yes,no,pre-specified tank jungle identity (pet resist/HP scaling)
+Nunu,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Nunu,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Olaf,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Olaf,JUNGLE,system-exposed,ad_fighter_junglers,jungle_off_sundered,nerf,yes,no,pre-specified AD fighter jungle identity (Sundered Sky class)
+Olaf,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Olaf,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Orianna,BOTTOM,system-exposed,bot_mages,adc_vs_bot_mages,suppress,yes,no,pre-specified mage-carry identity; notes named the class not the champs
+Orianna,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Orianna,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Orianna,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Ornn,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Ornn,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Ornn,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Ornn,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Ornn,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Pantheon,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Pantheon,JUNGLE,system-exposed,ad_fighter_junglers,jungle_off_sundered,nerf,yes,no,pre-specified AD fighter jungle identity (Sundered Sky class)
+Pantheon,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Pantheon,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Pantheon,UTILITY,system-exposed,roaming_supports,less_default_roam,nerf,yes,no,pre-specified engage/roam support identity; quest hits leaving bot
+Poppy,BOTTOM,direct,,named_26.16,mixed,no,yes,26.16 notes: Shift off Hail of Blades / Sundered Sky fighter into tank
+Poppy,JUNGLE,direct,,named_26.16,mixed,yes,yes,26.16 notes: Shift off Hail of Blades / Sundered Sky fighter into tank
+Poppy,MIDDLE,direct,,named_26.16,mixed,no,yes,26.16 notes: Shift off Hail of Blades / Sundered Sky fighter into tank
+Poppy,TOP,direct,,named_26.16,mixed,no,yes,26.16 notes: Shift off Hail of Blades / Sundered Sky fighter into tank
+Poppy,UTILITY,direct,,named_26.16,mixed,no,yes,26.16 notes: Shift off Hail of Blades / Sundered Sky fighter into tank
+Pyke,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Pyke,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Pyke,UTILITY,system-exposed,roaming_supports,less_default_roam,nerf,yes,no,pre-specified engage/roam support identity; quest hits leaving bot
+Qiyana,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Qiyana,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Qiyana,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Qiyana,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Qiyana,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Quinn,BOTTOM,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes official ADC MR list
+Quinn,JUNGLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Quinn,MIDDLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes also hoped for more AD mid
+Quinn,TOP,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Quinn,UTILITY,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Rakan,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Rakan,UTILITY,system-exposed,roaming_supports,less_default_roam,nerf,yes,no,pre-specified engage/roam support identity; quest hits leaving bot
+Rammus,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Rammus,JUNGLE,system-exposed,ap_and_tank_junglers,jungle_off_sundered,buff,yes,no,pre-specified tank jungle identity (pet resist/HP scaling)
+Rammus,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Rammus,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+RekSai,JUNGLE,system-exposed,ad_fighter_junglers,jungle_off_sundered,nerf,yes,no,pre-specified AD fighter jungle identity (Sundered Sky class)
+RekSai,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+RekSai,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+RekSai,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Rell,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Rell,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Rell,UTILITY,system-exposed,roaming_supports,less_default_roam,nerf,yes,no,pre-specified engage/roam support identity; quest hits leaving bot
+Renata,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Renata,UTILITY,system-exposed,lane_supports,less_default_roam,buff,yes,no,pre-specified sit-lane / enchanter identity
+Renekton,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Renekton,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Renekton,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Renekton,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Renekton,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Rengar,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Rengar,JUNGLE,system-exposed,ad_fighter_junglers,jungle_off_sundered,nerf,yes,no,pre-specified AD fighter jungle identity (Sundered Sky class)
+Rengar,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Rengar,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Riven,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Riven,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Riven,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Riven,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Riven,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Rumble,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Rumble,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Rumble,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Rumble,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Rumble,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Ryze,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Ryze,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Ryze,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Ryze,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Ryze,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Samira,BOTTOM,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes official ADC MR list
+Samira,JUNGLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Samira,MIDDLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes also hoped for more AD mid
+Samira,TOP,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Sejuani,JUNGLE,system-exposed,ap_and_tank_junglers,jungle_off_sundered,buff,yes,no,pre-specified tank jungle identity (pet resist/HP scaling)
+Sejuani,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Sejuani,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Sejuani,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Senna,BOTTOM,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes official ADC MR list
+Senna,MIDDLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes also hoped for more AD mid
+Senna,TOP,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Senna,UTILITY,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; support Senna is not the bot-carry job
+Seraphine,BOTTOM,system-exposed,bot_mages,adc_vs_bot_mages,suppress,yes,no,pre-specified mage-carry identity; notes named the class not the champs
+Seraphine,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Seraphine,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Seraphine,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Seraphine,UTILITY,system-exposed,lane_supports,less_default_roam,buff,yes,no,pre-specified sit-lane / enchanter identity
+Sett,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Sett,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Sett,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Sett,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Sett,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Shaco,JUNGLE,system-exposed,ad_fighter_junglers,jungle_off_sundered,nerf,yes,no,pre-specified AD assassin jungle identity
+Shaco,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Shaco,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Shaco,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Shen,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Shen,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Shen,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Shen,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Shen,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Shyvana,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Shyvana,JUNGLE,system-exposed,ad_fighter_junglers,jungle_off_sundered,nerf,yes,no,pre-specified AD fighter jungle identity (hybrid; locked as fighter)
+Shyvana,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Shyvana,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Shyvana,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Singed,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Singed,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Singed,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Singed,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Singed,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Sion,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Sion,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Sion,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Sion,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Sion,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Sivir,BOTTOM,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes official ADC MR list
+Sivir,MIDDLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes also hoped for more AD mid
+Sivir,TOP,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Sivir,UTILITY,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Skarner,JUNGLE,system-exposed,ap_and_tank_junglers,jungle_off_sundered,buff,yes,no,pre-specified tank jungle identity (pet resist/HP scaling)
+Skarner,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Skarner,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Smolder,BOTTOM,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes official ADC MR list
+Smolder,MIDDLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes also hoped for more AD mid
+Smolder,TOP,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Sona,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Sona,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Sona,UTILITY,system-exposed,lane_supports,less_default_roam,buff,yes,no,pre-specified sit-lane / enchanter identity
+Soraka,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Soraka,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Soraka,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Soraka,UTILITY,system-exposed,lane_supports,less_default_roam,buff,yes,no,pre-specified sit-lane / enchanter identity
+Swain,BOTTOM,system-exposed,bot_mages,adc_vs_bot_mages,suppress,yes,no,pre-specified mage-carry identity; notes named the class not the champs
+Swain,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Swain,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Swain,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Swain,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Sylas,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Sylas,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Sylas,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Sylas,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Sylas,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Syndra,BOTTOM,system-exposed,bot_mages,adc_vs_bot_mages,suppress,yes,no,pre-specified mage-carry identity; notes named the class not the champs
+Syndra,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Syndra,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Syndra,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+TahmKench,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+TahmKench,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+TahmKench,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+TahmKench,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+TahmKench,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Taliyah,BOTTOM,system-exposed,bot_mages,adc_vs_bot_mages,suppress,yes,no,pre-specified mage-carry identity; notes named the class not the champs
+Taliyah,JUNGLE,system-exposed,ap_and_tank_junglers,jungle_off_sundered,buff,yes,no,pre-specified AP jungle identity (pet AP scaling)
+Taliyah,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Taliyah,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Taliyah,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Talon,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Talon,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Talon,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Talon,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Taric,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Taric,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Taric,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Taric,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Taric,UTILITY,system-exposed,lane_supports,less_default_roam,buff,yes,no,pre-specified sit-lane / peel identity
+Teemo,,control,,,,no,no,empty role — keep for pick/win/ban; exclude from role-shape tables
+Teemo,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Teemo,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Teemo,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Teemo,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Teemo,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Thresh,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Thresh,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Thresh,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Thresh,UTILITY,system-exposed,roaming_supports,less_default_roam,nerf,yes,no,pre-specified engage/roam support identity; quest hits leaving bot
+Tristana,BOTTOM,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes ADC MR (called out separately; same job)
+Tristana,JUNGLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Tristana,MIDDLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes named Tristana as a possible AD mid
+Tristana,TOP,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Tristana,UTILITY,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Trundle,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Trundle,JUNGLE,system-exposed,ad_fighter_junglers,jungle_off_sundered,nerf,yes,no,pre-specified AD fighter jungle identity (Sundered Sky class)
+Trundle,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Trundle,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Trundle,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Tryndamere,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Tryndamere,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Tryndamere,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Tryndamere,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Tryndamere,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+TwistedFate,BOTTOM,system-exposed,bot_mages,adc_vs_bot_mages,suppress,yes,no,pre-specified mage-carry identity; notes named the class not the champs
+TwistedFate,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+TwistedFate,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+TwistedFate,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+TwistedFate,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Twitch,BOTTOM,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes official ADC MR list
+Twitch,JUNGLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Twitch,MIDDLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes also hoped for more AD mid
+Twitch,TOP,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Twitch,UTILITY,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Udyr,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Udyr,JUNGLE,system-exposed,ad_fighter_junglers,jungle_off_sundered,nerf,yes,no,pre-specified AD fighter jungle identity (Sundered Sky class)
+Udyr,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Udyr,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Udyr,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Urgot,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Urgot,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Urgot,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Urgot,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Urgot,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Varus,BOTTOM,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes official ADC MR list
+Varus,JUNGLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Varus,MIDDLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes also hoped for more AD mid
+Varus,TOP,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Varus,UTILITY,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Vayne,BOTTOM,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes official ADC MR list
+Vayne,JUNGLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Vayne,MIDDLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes also hoped for more AD mid
+Vayne,TOP,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Vayne,UTILITY,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Veigar,BOTTOM,system-exposed,bot_mages,adc_vs_bot_mages,suppress,yes,no,pre-specified mage-carry identity; notes named the class not the champs
+Veigar,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Veigar,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Veigar,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Velkoz,BOTTOM,system-exposed,bot_mages,adc_vs_bot_mages,suppress,yes,no,pre-specified mage-carry identity; notes named the class not the champs
+Velkoz,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Velkoz,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Velkoz,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Vex,BOTTOM,system-exposed,bot_mages,adc_vs_bot_mages,suppress,yes,no,pre-specified mage-carry identity; notes named the class not the champs
+Vex,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Vex,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Vex,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Vi,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Vi,JUNGLE,system-exposed,ad_fighter_junglers,jungle_off_sundered,nerf,yes,no,pre-specified AD fighter jungle identity (Sundered Sky class)
+Vi,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Vi,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Vi,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Viego,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Viego,JUNGLE,system-exposed,ad_fighter_junglers,jungle_off_sundered,nerf,yes,no,pre-specified AD fighter jungle identity (Sundered Sky class)
+Viego,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Viego,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Viego,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Viktor,BOTTOM,system-exposed,bot_mages,adc_vs_bot_mages,suppress,yes,no,pre-specified mage-carry identity; notes named the class not the champs
+Viktor,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Viktor,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Viktor,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Viktor,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Vladimir,BOTTOM,system-exposed,bot_mages,adc_vs_bot_mages,suppress,yes,no,pre-specified mage-carry identity; notes named the class not the champs
+Vladimir,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Vladimir,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Vladimir,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Vladimir,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Volibear,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Volibear,JUNGLE,system-exposed,ad_fighter_junglers,jungle_off_sundered,nerf,yes,no,pre-specified AD fighter jungle identity (Sundered Sky class)
+Volibear,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Volibear,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Volibear,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Warwick,JUNGLE,system-exposed,ad_fighter_junglers,jungle_off_sundered,nerf,yes,no,pre-specified AD fighter jungle identity (Sundered Sky class)
+Warwick,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Warwick,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Warwick,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Xayah,BOTTOM,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes official ADC MR list
+Xayah,JUNGLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Xerath,BOTTOM,system-exposed,bot_mages,adc_vs_bot_mages,suppress,yes,no,pre-specified mage-carry identity; notes named the class not the champs
+Xerath,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Xerath,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Xerath,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Xerath,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+XinZhao,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+XinZhao,JUNGLE,system-exposed,ad_fighter_junglers,jungle_off_sundered,nerf,yes,no,pre-specified AD fighter jungle identity (Sundered Sky class)
+XinZhao,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+XinZhao,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+XinZhao,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Yasuo,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Yasuo,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Yasuo,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Yasuo,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Yone,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Yone,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Yone,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Yone,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Yone,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Yorick,,control,,,,no,no,empty role — keep for pick/win/ban; exclude from role-shape tables
+Yorick,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Yorick,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Yorick,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Yorick,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Yorick,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Yunara,BOTTOM,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes official ADC MR list
+Yunara,MIDDLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes also hoped for more AD mid
+Yuumi,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Yuumi,UTILITY,system-exposed,lane_supports,less_default_roam,buff,yes,no,pre-specified sit-lane / enchanter identity
+Zaahen,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Zaahen,JUNGLE,system-exposed,ad_fighter_junglers,jungle_off_sundered,nerf,yes,no,pre-specified AD fighter jungle identity (Sundered Sky class)
+Zaahen,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Zaahen,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Zaahen,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Zac,JUNGLE,system-exposed,ap_and_tank_junglers,jungle_off_sundered,buff,yes,no,pre-specified tank jungle identity (pet resist/HP scaling)
+Zac,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Zac,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Zac,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Zed,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Zed,JUNGLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Zed,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Zed,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Zed,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Zeri,BOTTOM,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes official ADC MR list
+Zeri,JUNGLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Zeri,MIDDLE,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,yes,no,26.16 notes also hoped for more AD mid
+Zeri,TOP,system-exposed,adc_marksmen,adc_vs_bot_mages,buff,no,no,got the base MR; not the bot-lane job
+Ziggs,BOTTOM,system-exposed,bot_mages,adc_vs_bot_mages,suppress,yes,no,pre-specified mage-carry identity; notes named the class not the champs
+Ziggs,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Ziggs,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Ziggs,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Zilean,BOTTOM,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Zilean,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Zilean,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Zilean,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Zoe,BOTTOM,system-exposed,bot_mages,adc_vs_bot_mages,suppress,yes,no,pre-specified mage-carry identity; notes named the class not the champs
+Zoe,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Zoe,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Zoe,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Zyra,BOTTOM,system-exposed,bot_mages,adc_vs_bot_mages,suppress,yes,no,pre-specified mage-carry identity; notes named the class not the champs
+Zyra,JUNGLE,system-exposed,ap_and_tank_junglers,jungle_off_sundered,buff,yes,no,pre-specified AP jungle identity (pet AP scaling)
+Zyra,MIDDLE,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Zyra,TOP,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role
+Zyra,UTILITY,control,,,,no,no,not named on 26.16 and not in a stated-job class for this role

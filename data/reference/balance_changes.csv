@@ -1,0 +1,19 @@
+patch,champion,direction,system,magnitude,intended_role,stated_intent,applies_to_sr,note
+26.15,Alistar,buff,stats,small,UTILITY,Restore roam-support identity after mobility-boot removal,yes,Move speed 330 to 335
+26.15,Bel'Veth,rework,kit,structural,JUNGLE,Move power from early invade to late-game evolution fantasy,yes,Gameplay update not a simple buff or nerf
+26.15,Kai'Sa,buff,kit,small,BOTTOM,Help late-game hyperscale after a weak patch,yes,Passive Caustic Wounds scaling
+26.15,Locke,nerf,kit,medium,MIDDLE,Keep climbing mastery in line; cut early safety,yes,HP and Q/W damage and MS
+26.15,Maokai,buff,kit,small,JUNGLE,Bring jungle tanks back; not focused on top,yes,Q monster damage and AP ratio
+26.15,Mordekaiser,mixed,kit,medium,TOP,Undo overshot R buff; improve catch with E,yes,E cooldown down; R stolen stats 13% to 10%
+26.15,Naafiri,nerf,kit,medium,MIDDLE,Still too strong when ult snowballs in solo and pro,yes,R damage and packmate damage
+26.15,Riven,nerf,kit,medium,TOP,Cut Endless Hunger snowball via R AD ratios,yes,Blade of the Exile and Wind Slash ratios
+26.15,Sylas,nerf,kit,small,MIDDLE,Pull back an overshot 26.12 buff,yes,Q first-lash damage
+26.15,Volibear,buff,kit,small,TOP,More gap-close for laners without raising the ceiling,yes,Q cooldown
+26.15,Zac,buff,kit,small,JUNGLE,Lift unique tank jungle presence,yes,Armor growth and E cooldown
+26.16,Azir,buff,kit,medium,MIDDLE,Moderate laning help while PTA is his keystone,yes,Q base damage
+26.16,Bel'Veth,nerf,kit,small,JUNGLE,Dull a Kayle-like late-game spike after the 26.15 update,yes,Health growth and true-form attack speed
+26.16,Camille,mixed,kit,medium,UTILITY,Nerf support roam; keep or buff top,yes,Must split by role. Early shield down; W and later shield up
+26.16,Gwen,buff,kit,small,TOP,Restore passive sustain after earlier nerfs,yes,A Thousand Cuts healing
+26.16,Kennen,buff,kit,medium,MIDDLE,Compensate Rocketbelt reshape for flank ults,yes,R resists and damage
+26.16,Nasus,mixed,kit,small,TOP,Pull jungle and top closer in Q stack power,yes,More stacks on last-hit; fewer on champs/large units
+26.16,Poppy,mixed,kit,medium,JUNGLE,Shift off Hail of Blades / Sundered Sky fighter into tank,yes,Early AD down; health-scaling and mana up

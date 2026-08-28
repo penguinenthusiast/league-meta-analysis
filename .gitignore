@@ -1,18 +1,23 @@
-# Environment variables/API keys
+# API key — never commit
 .env
 
-# Python cache files
+# Raw pulls (large, rebuildable, contain PUUIDs)
+data/raw/*
+!data/raw/.gitkeep
+
+# Player-level rows and the SQLite copy (PUUID). Rebuild locally from flatten.
+data/processed/participants.csv
+data/processed/meta.sqlite
+
+# Editor / agent notes — local only
+.cursor/
+
+# Python / Jupyter / OS
 __pycache__/
 *.pyc
-
-# Jupyter temporary files
 .ipynb_checkpoints/
-
-# Optional environment folders
 .venv/
 venv/
 env/
-
-# OS files
 .DS_Store
 Thumbs.db

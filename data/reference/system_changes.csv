@@ -1,0 +1,22 @@
+patch,change_name,change_type,direction,exposed_class,stated_intent,note
+26.15,Aegis of Valor,ranked_rule,mixed,all_ranked,Make ranked about winning not grades,No more loss reduction; double LP on wins only. Confounder for 26.15 high elo not a champion treatment
+26.15,Master duo queue,ranked_rule,buff,high_elo_duo,Allow close-rank duos in Master only,GM/Challenger still cannot duo. Confounder for high-elo 26.15
+26.15,Bastionbreaker,item,buff,lethality_users,Make an unused lethality item worth buying,Cost down; shaped-charge damage up
+26.15,Terminus,item,buff,on_hit_marksmen,Make Terminus a real late-game on-hit capstone,On-hit magic damage now scales with AD/AP
+26.15,Yun Tal Wildarrows,item,buff,crit_adcs,Restore a scaling crit option,Component cheaper; attack speed up
+26.15,Jack of All Trades,rune,nerf,multi_stat_builds,Still fun but too cheap with new items,Adaptive force at 5/10 breakpoints down
+26.16,Support role quest,role_quest,nerf,roaming_supports,Stop early roam as the default support plan,Worse quest progress and gold/XP outside bot until level 5
+26.16,ADC magic resistance,base_stats,buff,adc_marksmen,Help ADCs vs bot mages early; maybe more AD mid,Class-wide MR 30 to 33. Not 27 separate champion rows
+26.16,Jungle pets,jungle,buff,ap_and_tank_junglers,Diversify jungle off AD fighters,Pets scale more with AP armor MR and HP
+26.16,Sundered Sky,item,nerf,ad_fighter_junglers,Cut the dominant AD fighter item,Less heal; recipe and HP tweak
+26.16,Sunfire Cape,item,mixed,tank_junglers,Match Hollow Radiance cost; more PvP less clear,Damage vs champs up; monster modifier down; gold cost up
+26.16,Black Cleaver,item,buff,melee_ad_fighters,Make it a fighter item again not Smolder/Senna,AD up; ranged move-speed split
+26.16,Eclipse,item,buff,ad_fighters,Bring back a non-lethality early AD item,Max-HP damage up
+26.16,Sterak's Gage,item,buff,juggernauts_divers,Take teamfight slot back from Guardian Angel,More bonus AD from base AD
+26.16,Berserker's Greaves,item,buff,ad_bot_and_mid,Help AD champs in bot and mid,Attack speed up
+26.16,Runaan's Hurricane,item,buff,on_hit_adcs,Bring back a lost unique ADC item,Bolt damage and MS up
+26.16,Tiamat,item,buff,hydra_fighters,Make buying the component not a trap,AD 20 to 25
+26.16,Spellslinger's Shoes,item,buff,mid_mages,Shift mage power back to mid vs bot,Magic pen up
+26.16,Chainlaced Crushers,item,nerf,mid_mr_boots,Less free MR vs mages in mid,MR 30 to 25
+26.16,Hail of Blades,rune,nerf,early_roam_melee,Soften front-loaded roam power,Melee attack-speed 120% to 90%
+26.16,Fleet Footwork,rune,buff,lane_sustain,Give Precision a sustain option after early lane,Base heal up
